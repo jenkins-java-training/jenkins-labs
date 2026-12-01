@@ -46,6 +46,8 @@ process.
 - Ajoutez le script suivant dans le champ de commande Shell :
 
 ```
+export JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64
+export PATH=$JAVA_HOME/bin:/usr/bin:/bin
 # Construire l'image Docker avec le BUILD_NUMBER de Jenkins
 ./mvnw spring-boot:build-image   -Dspring-boot.build-image.imageName=<docker-id>/spring-petclinic:$BUILD_NUMBER
 # Se connecter à Docker Hub en utilisant le token d'accès
